@@ -1,5 +1,5 @@
 context:
-  version: "0.5.11"
+  version: "0.5.13"
 
 package:
   name: fresh-editor
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/sinelaw/fresh/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: b4cdf4fa892cff195991c53c80a04ee22f1b705959a9cbcbee6ea21446d7b173
+  sha256: a14a1d122f0fafe461ec3946b37629fbe318593c6598b4f7d3dba80aafd3b1cc
 
 build:
   number: 0
